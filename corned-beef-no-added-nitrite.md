@@ -30,6 +30,8 @@ Refrigerated salt-brined brisket, in the gray corned beef tradition. No Prague p
 6. Check with a meat thermometer: USDA minimum is 145°F (63°C) followed by at least three minutes of rest; brisket usually needs considerably more cooking for tenderness. Rest 10 minutes, then slice thinly across the grain.
 7. Refrigerate leftovers within two hours and use within 3–4 days, or freeze.
 
+![Top view of brisket showing cuts parallel to the grain versus perpendicular to the grain](corned-beef-slice-across-grain.svg)
+
 ## Notes
 
 This is a short, refrigerated marinade, not a shelf-stable curing or preservation process. Do not extend the brine beyond the USDA's 3–5-day refrigerator guidance for raw beef. Do not dilute the brine or change the salt measurement casually: different kosher salt brands vary in density. Keep the entire cut cold and submerged. If making more than one brisket, repeat the complete brine in separate bags rather than crowding the meat.

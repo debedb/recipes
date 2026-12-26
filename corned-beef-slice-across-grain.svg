@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" role="img" aria-labelledby="title desc">
+<title id="title">How to slice brisket across the grain</title>
+<desc id="desc">Top views of brisket with muscle fibers running horizontally. On the left, cuts running parallel to the fibers leave long chewy fibers. On the right, vertical cuts at ninety degrees to the fibers yield tender thin slices.</desc>
+<defs>
+  <marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto-start-reverse"><path d="M0 0L7 3.5L0 7Z" fill="#433329"/></marker>
+  <clipPath id="meat"><path d="M12 29Q18 8 54 8L242 12Q270 15 286 34Q302 56 285 87L275 111Q261 125 223 128L59 123Q24 123 12 101Q1 79 8 53Z"/></clipPath>
+  <g id="brisket">
+    <path d="M12 29Q18 8 54 8L242 12Q270 15 286 34Q302 56 285 87L275 111Q261 125 223 128L59 123Q24 123 12 101Q1 79 8 53Z" fill="#9e765b" stroke="#583a2b" stroke-width="2.5"/>
+    <g clip-path="url(#meat)" fill="none" stroke="#624633" stroke-width="2.8" stroke-linecap="round" opacity=".85">
+      <path d="M-5 26Q46 18 102 26T208 29T303 26"/>
+      <path d="M-5 39Q45 33 100 40T213 42T301 40"/>
+      <path d="M-5 53Q48 48 104 54T210 58T303 54"/>
+      <path d="M-5 67Q50 62 106 68T213 72T303 68"/>
+      <path d="M-5 81Q48 75 100 81T216 86T303 81"/>
+      <path d="M-5 95Q48 89 104 95T212 100T303 95"/>
+      <path d="M-5 108Q48 102 103 108T211 114T303 108"/>
+    </g>
+  </g>
+</defs>
+<rect width="800" height="400" rx="18" fill="#f7f4ed"/>
+<g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" fill="#292823">
+  <text x="400" y="35" text-anchor="middle" font-size="23" font-weight="700">Slice across the grain</text>
+  <text x="400" y="59" text-anchor="middle" font-size="14" fill="#625c54">Look at the direction of the muscle fibers before cutting.</text>
+  <rect x="24" y="80" width="364" height="290" rx="12" fill="#fff" stroke="#d9d2c5"/>
+  <rect x="412" y="80" width="364" height="290" rx="12" fill="#fff" stroke="#d9d2c5"/>
+  <text x="206" y="109" text-anchor="middle" font-size="18" font-weight="700" fill="#a3262b">WITH THE GRAIN ✗</text>
+  <text x="594" y="109" text-anchor="middle" font-size="18" font-weight="700" fill="#245f43">ACROSS THE GRAIN ✓</text>
+  <g transform="translate(56 157)"><use href="#brisket"/>
+    <g clip-path="url(#meat)" stroke="#fff5ec" stroke-width="6"><path d="M0 46H300M0 89H300"/></g>
+    <g clip-path="url(#meat)" stroke="#a3262b" stroke-width="3" stroke-dasharray="7 5"><path d="M0 46H300M0 89H300"/></g>
+  </g>
+  <g transform="translate(444 157)"><use href="#brisket"/>
+    <g clip-path="url(#meat)" stroke="#f9fff6" stroke-width="5"><path d="M122 0V137M143 0V137M164 0V137M185 0V137M206 0V137M227 0V137M248 0V137M269 0V137"/></g>
+    <g clip-path="url(#meat)" stroke="#245f43" stroke-width="2.8" stroke-dasharray="7 4"><path d="M122 0V137M143 0V137M164 0V137M185 0V137M206 0V137M227 0V137M248 0V137M269 0V137"/></g>
+  </g>
+  <g stroke="#433329" stroke-width="2.4" fill="none" marker-start="url(#arr)" marker-end="url(#arr)">
+    <path d="M115 144H297"/><path d="M503 144H685"/>
+  </g>
+  <text x="206" y="134" font-size="12" text-anchor="middle">Grain direction</text>
+  <text x="594" y="134" font-size="12" text-anchor="middle">Grain direction</text>
+  <path d="M76 308H336" stroke="#a3262b" stroke-width="3" stroke-dasharray="7 5"/>
+  <path d="M737 173V284" stroke="#245f43" stroke-width="3" stroke-dasharray="7 4"/>
+  <path d="M724 286H737V273" fill="none" stroke="#245f43" stroke-width="2"/>
+  <text x="594" y="306" text-anchor="middle" font-size="13" font-weight="650" fill="#245f43">Cut lines at 90° to the fibers</text>
+  <text x="206" y="337" text-anchor="middle" font-size="15" font-weight="600">Long, chewy muscle fibers</text>
+  <text x="594" y="337" text-anchor="middle" font-size="15" font-weight="600">Short fibers in tender, thin slices</text>
+  <text x="400" y="389" text-anchor="middle" font-size="12" fill="#625c54">Illustration: brisket seen from above; dashed lines mark the cuts.</text>
+</g>
+</svg>
